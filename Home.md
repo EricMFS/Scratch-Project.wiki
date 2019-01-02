@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjimLHP38_fAhWh6IMKHfmVBKkQjRx6BAgBEAU&url=https%3A%2F%2Fwww.britannica.com%2Fstory%2Fare-black-and-white-colors&psig=AOvVaw3ykD2UUNHG9XFel9MakF8c&ust=1546540781172894)Welcome to the Scratch-Project wiki!
